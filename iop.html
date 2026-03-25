@@ -1,0 +1,36 @@
+ <html>
+    <head><title>jkl</title>
+        <style>
+            form{
+                text-align:center;
+                margin-top: 50px;
+            }
+            input,button{
+                padding:10px;
+                margin:5px;
+
+            }
+
+        </style>
+        <script>
+        function showmessage(){
+        let user= document.getElementbyId("username").value;
+        
+            if(user.trim()==="")
+        {
+            alert("enter user name");
+        }
+        else{
+            alert("welcome"+user);
+        }
+        }
+      </script>
+    </head>
+    <body>
+        <form>
+      <input type="text" id="username" placeholder="enter username"><br>
+      <button type="button" Onclick="showmessage()">click here</button>
+      </form>
+      
+    </body>
+ </html>
